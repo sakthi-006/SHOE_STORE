@@ -1,0 +1,60 @@
+body{
+margin: 0;
+paddinng:0;
+background-image: linear-gradient(to left, #FF1B6B, #45CAFF);
+}
+#navs{
+    color: #FF1B6B;
+}
+.collapse.navbar-collapse{
+    text-align: center;
+}
+.add-to-cart-btn{
+    transition:0.3s;
+}
+
+.add-to-cart-btn:hover{
+    transform:scale(1.08);
+}
+h1{
+  font-family: "Notable", sans-serif !important;
+  font-weight: 400 !important;
+  font-style: normal !important;
+text-align: center !important ;
+color:rgb(61, 43, 224) !important;
+font-weight: bold !important;
+text-decoration: dashed  !important ;
+}
+.btn-btn-primary{
+    text-align: end;
+}
+img{
+    transition:0.4s;
+}
+
+img:hover{
+    transform:translateY(-10px);
+}
+.btn-primary:hover{
+    animation:bounce 0.5s;
+}
+
+@keyframes bounce{
+    0%{transform:scale(1);}
+    50%{transform:scale(1.2);}
+    100%{transform:scale(1);}
+}
+.col{
+    animation:fadeIn 1s ease;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}

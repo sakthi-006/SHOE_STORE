@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ADD TO CART USING JS</title>
+    <link rel="stylesheet" href="cart.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Notable&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"  />
+</head>
+
+<body>
+     <div class="container">
+        <div class="header">
+          <h1>SAK LIFESTYLES</h1>
+        </div>
+     </div>
+     <!-- navbar bs starts -->
+      <nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top id=navs" style="background-color:  #e3f2fd;">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Shopping</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav" style="justify-content:center;">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link active" href="#">HOME</a> 
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" href="#">SHOES</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" href="#">STYLING</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" href="#">PRICING</a>
+        </li>
+         </ul>
+          
+    </div>
+          
+        <button class="btn btn-primary"><i class="fa-solid fa-cart-shopping"></i>
+       <span id="cart-count">0</span>
+      </button>
+     <!-- <form class="d-flex">
+      <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+      <button class="btn btn-outline-success" type="submit">Search</button>
+    </form> -->
+  </div>
+</nav>
+     <!-- navbar bs ends -->
+      <br>
+      <!-- images and colunmn starts  -->
+      <!-- <div class="container">
+        <div class="row">
+          <div class="col-sm">
+            <div class="card" style="width: 18rem;">
+              <img src="./images/img1.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                  <h5 class="card-title">RED LAGON STYLISH SHOE </h5>
+                   <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+                    <p class="card-text">PRICE:1299/-</p>
+                    <a href="#" class="btn btn-primary">ADD TO CART </a>
+                  </div>
+              </div>
+          <div class="col-sm">
+            <div class="card" style="width: 18rem;">
+              <img src="./images/img1.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                  <h5 class="card-title">RED LAGON STYLISH SHOE </h5>
+                   <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+                    <p class="card-text">PRICE:1299/-</p>
+                    <a href="#" class="btn btn-primary">ADD TO CART </a>
+                  </div>
+              </div>
+          </div>
+        </div>
+      </div> -->
+<!-- colunms -->
+       <div class="container">
+  <div class="row">
+    <div class="col">
+      <img src="./images/img1.jpg" alt="Item1">
+      <br>
+      <b>RED LAGON STYLISH STRIPPED SHOES</b>
+      <p><b>PRICE:</b> 1299/-</p>
+      <button class="add-to-cart-btn" data-id="1" data-name="RED LAGON STYLISH STRIPPED SHOES" data-price="1299">Add to Cart</button>
+
+    </div>
+  
+    <div class="col">
+      <img src="./images/img2.jpg" alt="Item1">
+      <br>
+      <b>ICONIC BLUE LAGON SHOE </b>
+      <p><b>PRICE:</b>4399/-</p>
+      <button class="add-to-cart-btn" data-id="2" data-name="ICONIC BLUE LAGON SHOE" data-price="4399">Add to Cart</button>
+
+    </div>
+  </div>
+</div>
+<br>
+<!-- row2 -->
+<div class="container">
+<div class="row">
+    <div class="col">
+      <img src="./images/img3.jpg" alt="Item1">
+      <br>
+      <b>WHITE FORMAL SHOES</b>
+      <p><b>PRICE:</b> 9199/-</p>
+      <button class="add-to-cart-btn" data-id="3" data-name="WHITE FORMAL SHOES" data-price="9199">Add to Cart</button>
+
+    </div>
+  
+    <div class="col">
+      <img src="./images/img4.jpg" alt="Item1">
+      <br>
+      <b>ICONIC  MICKY LACE SHOES</b>
+      <p><b>PRICE:</b>8999</p>
+     <button class="add-to-cart-btn" data-id="4" data-name="ICONIC  MICKY LACE SHOES" data-price="8999">Add to Cart</button>
+
+    </div>
+  </div>
+</div>
+<br>
+<div class="container">
+<div class="row">
+    <div class="col">
+      <img src="./images/img5.jpg" alt="Item1">
+      <br>
+      <b>BLUE LAGON STRIPPED SHOES </b>
+      <p><b>PRICE:</b> 7999/-</p>
+       <button class="add-to-cart-btn" data-id="5" data-name="BLUE LAGON STRIPPED SHOES" data-price="7999">Add to Cart</button>
+    </div>
+  
+    <div class="col">
+      <img src="./images/img6.jpg" alt="Item1">
+      <br>
+      <b>WHITE STRIPPY LOAD SHOES</b>
+      <p><b>PRICE:</b>7992</p>
+      <button class="add-to-cart-btn" data-id="6" data-name="WHITE STRIPPY LOAD SHOES" data-price="7992">Add to Cart</button>
+    </div>
+  </div>
+</div>
+      <!-- images and colunmn ends  -->
+<hr>
+
+<div class="container">
+    <h2>Checkout</h2>
+
+    <ul id="cart-items"></ul>
+
+    <h3>Total: ₹<span id="total-price">0</span></h3>
+</div>
+
+    <script src="cart.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js" integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js" integrity="sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDz/bgldoEyl4H0zUF0QKbrJ0EcQF" crossorigin="anonymous"></script>
+</body>
+</html>
